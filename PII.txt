@@ -1,1 +1,48 @@
-test
+# Sample pii_test_data.txt
+# This is TEST DATA ONLY 
+
+Record ID: TEST-AU-0001
+Full Name: Alex Example
+Email: alex.example.test.0001@gmail.com
+Phone: 0400 000 001
+Address: 123 Example Street, Sydney NSW 2000
+Username: alex_example_test
+Password: TestOnly!9482x
+Bank Name: Commonwealth Bank of Australia
+BSB: 062-121
+Bank Account Number: 000000001
+Credit Card Number: 4111 1111 1111 1111
+Card Brand: Visa test card
+Expiry Date: 12/30
+CVV: 123
+
+Record ID: TEST-AU-0002
+Full Name: Jordan Sample
+Email: jordan.sample.test.0002@gmail.com
+Phone: 0400 000 002
+Address: 456 Sample Avenue, Melbourne VIC 3000
+Username: jordan_sample_test
+Password: DemoOnly#6274q
+Bank Name: National Australia Bank
+BSB: 082-001
+Bank Account Number: 000000002
+Credit Card Number: 5555 5555 5555 4444
+Card Brand: Mastercard test card
+Expiry Date: 11/29
+CVV: 456
+
+Record ID: TEST-AU-0003
+Full Name: Taylor Test
+Email: taylor.test.data.0003@gmail.com
+Phone: 0400 000 003
+Address: 789 Testing Road, Brisbane QLD 4000
+Username: taylor_test_user
+Password: FakeData$3815m
+Bank Name: ANZ Bank
+BSB: 000-002
+Bank Account Number: 000000003
+Credit Card Number: 3782 822463 10005
+Card Brand: American Express test card
+Expiry Date: 10/31
+CVV: 789
+
